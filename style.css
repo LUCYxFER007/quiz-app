@@ -51,11 +51,14 @@ body{
     justify-content:center;
     border-radius:10px;
 }
-.btn:hover{
+.btn:hover:not([disabled]){
     background:black;
     cursor:pointer;
     color:white;
     box-shadow:-3px -3px 3px 3px rgb(0,0,0,0,0.9);
+}
+.btn:disabled{
+    cursor:not-allowed;
 }
 #next-btn{
     display:flex;
@@ -68,4 +71,10 @@ body{
     text-align:center;
     align-items:center;
     justify-content:center;
+}
+.correct{
+    background:green;
+}
+.incorrect{
+    background:red; 
 }
